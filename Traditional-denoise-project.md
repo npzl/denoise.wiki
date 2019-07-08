@@ -11,5 +11,19 @@ Welcome to the denoise wiki!
 3. H wavelet noise reduction Analysis:
 * Target: 研究小波域的降噪方法（细节图和近似图），算法含义。最好能用一种统计的理论解释（极大似然参数估计，贝叶斯参数估计，最小二乘参数估计）。
 * Paper:     
-*Code:     
-4.
+* Code:     
+4. Traditional Multiframe merge|fusion Theory Analysis:
+* Research direction: super resolution|HDR plus|HDR
+* Target: 目前最想用wiener滤波的角度建立模型，推导merge的weight公式。权重对噪声的影响基本明晰。
+* Paper: 
+* Code: 
+5. 传统方法深度学习化: 
+* Target: 传统算法Coding成可微分,梯度下降法求解;The theory of traditional algorithm 作为搭建深度学习的模型框架;将问题分解，分别用传统方法|深度学习解决。
+* Paper: 双边滤波的DL版本;guided filter的DL版本
+* Code: 
+6. International Conference on Image Processing|Transactions on Image Processing 降噪论文整理
+* Paper: 
+
+
+
+
