@@ -10,6 +10,6 @@ Welcome to the denoise wiki!
 * Code: Add noise.
 3. H wavelet noise reduction Analysis:
 * Target: 研究小波域的降噪方法（细节图和近似图），算法含义。最好能用一种统计的理论解释（极大似然参数估计，贝叶斯参数估计，最小二乘参数估计）。
-* Paper: 
-*Code: 
+* Paper:     
+*Code:     
 4.
