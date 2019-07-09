@@ -1,7 +1,7 @@
 Welcome to the denoise wiki!
 1. Camera Sensor Analysis:
 * Target: 对RAW|YUV|RGB|wavelet domain的噪声进行测量，得到相对于灰度或者其他物理量之间的关系，作为自适应降噪的guide。
-* Paper:
+* Paper: Radiometric CCD camera calibration and noise estimation.
 * Code：
 噪声测量相关论文。
 2. Camera Pipeline Noise Distribution Analysis:
